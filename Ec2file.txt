@@ -1,0 +1,2 @@
+This is my first file while using ec2 instances
+i am clonig the website using ssh address
